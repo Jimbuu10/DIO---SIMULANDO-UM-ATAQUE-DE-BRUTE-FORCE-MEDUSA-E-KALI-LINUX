@@ -1,2 +1,1 @@
-# DIO---SIMULANDO-UM-ATAQUE-DE-BRUTE-FORCE-MEDUSA-E-KALI-LINUX
-Registros do desafio de simulado de brute force de senhas.
+Este repositório contém a documentação prática, evidências e arquivos auxiliares desenvolvidos durante o laboratório do bootcamp de Cibersegurança da Digital Innovation One (DIO).
