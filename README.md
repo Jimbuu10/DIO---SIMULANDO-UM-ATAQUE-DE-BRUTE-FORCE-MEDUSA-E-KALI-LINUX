@@ -6,9 +6,7 @@ Ferramentas utilizadas:
 
 Atividades realizadas:
 
-- Verificação de portas abertas em ambiente vulnerável;
+- Verificação de portas abertas em ambiente vulnerável através do NMAP; 
 - Criação de Wordlists contendo usuários e senhas comuns;
 - Alcance de márquina vulnerável através de servidor FTP (através de ataques brute force de usuários e senhas comuns);
 - Tentativas de ataque de força bruta em formulários de Login Web.
-
-Esse é um breve resumo do que foi praticado.
